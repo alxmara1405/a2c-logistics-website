@@ -32,8 +32,8 @@ export default function About() {
     <PageTransition>
       <Seo
         path="/about"
-        title="About A2C Logistics — Driver-First Trucking in Lincoln, NE"
-        description="A2C Logistics is a driver-first trucking company in Lincoln, NE, built by operators who've run the miles. Real support, honest dispatch, and careers built to last for CDL Class A drivers."
+        title="About A2C Logistics — Driver-First Trucking in Chicago, IL"
+        description="A2C Logistics is a driver-first trucking company in Chicago, IL, built by operators who've run the miles. Real support, honest dispatch, and careers built to last for CDL Class A drivers."
       />
       {/* Hero */}
       <section className="pt-32 pb-20 bg-a2c-black">

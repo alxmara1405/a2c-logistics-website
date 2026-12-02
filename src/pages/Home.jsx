@@ -43,8 +43,8 @@ export default function Home() {
     <PageTransition>
       <Seo
         path="/"
-        title="A2C Logistics CO. — CDL Class A Driver Jobs in Lincoln, NE"
-        description="Driver-first trucking company in Lincoln, NE hiring company (W-2) and owner-operator CDL Class A drivers. Steady miles, real dispatch support, consistent home time. Driven to be different."
+        title="A2C Logistics CO. — CDL Class A Driver Jobs in Chicago, IL"
+        description="Driver-first trucking company in Chicago, IL hiring company (W-2) and owner-operator CDL Class A drivers. Steady miles, real dispatch support, consistent home time. Driven to be different."
       />
       <JsonLd data={localBusiness} />
       <Hero />

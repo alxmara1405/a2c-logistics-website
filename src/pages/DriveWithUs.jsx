@@ -75,8 +75,8 @@ export default function DriveWithUs() {
     <PageTransition>
       <Seo
         path="/drive-with-us"
-        title="CDL Class A Driver Jobs — Lincoln, NE | Drive With A2C"
-        description="Now hiring Class A CDL truck drivers in Lincoln, NE — company (W-2) and owner-operator positions. Competitive pay, real home time, and driver-first support. Apply to drive with A2C today."
+        title="CDL Class A Driver Jobs — Chicago, IL | Drive With A2C"
+        description="Now hiring Class A CDL truck drivers in Chicago, IL — company (W-2) and owner-operator positions. Competitive pay, real home time, and driver-first support. Apply to drive with A2C today."
       />
       <JsonLd data={jobPosting} />
       {/* Hero */}
@@ -88,7 +88,7 @@ export default function DriveWithUs() {
             </p>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading text-a2c-white">
               CDL Class A Driver Jobs in{' '}
-              <span className="text-a2c-red">Lincoln, NE</span>
+              <span className="text-a2c-red">Chicago, IL</span>
             </h1>
             <p className="mt-6 text-lg text-a2c-gray max-w-2xl mx-auto leading-relaxed">
               Drive with A2C — a driver-first organization that values your experience,

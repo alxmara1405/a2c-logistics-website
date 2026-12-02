@@ -40,8 +40,8 @@ export default function Fleet() {
     <PageTransition>
       <Seo
         path="/fleet"
-        title="Our Fleet & Equipment — A2C Logistics, Lincoln, NE"
-        description="Late-model, well-maintained trucks and trailers keep A2C Logistics drivers safe and rolling out of Lincoln, NE. Reliable equipment CDL Class A drivers can count on every run."
+        title="Our Fleet & Equipment — A2C Logistics, Chicago, IL"
+        description="Late-model, well-maintained trucks and trailers keep A2C Logistics drivers safe and rolling out of Chicago, IL. Reliable equipment CDL Class A drivers can count on every run."
       />
       {/* Hero */}
       <section className="pt-32 pb-20 bg-a2c-black">

@@ -7,7 +7,7 @@
 //
 // NAP single-source-of-truth = src/pages/Contact.jsx `contactInfo` (lines 10-15).
 // The strings below are byte-identical to that source (INT-SEO-04):
-//   name 'A2C Logistics CO.' · street '5950 Colfax Avenue' · locality 'Lincoln' · region 'NE' · ZIP '68507'
+//   name 'A2C Logistics CO.' · street '5240 W 47th Street' · locality 'Chicago' · region 'IL' · ZIP '60638'
 //   phone '(833) 562-3222' -> telephone '+1-833-562-3222' · email 'kevin@a2clogisticsco.com'
 //   hours 'Mon–Fri: 8AM–6PM' -> openingHours 'Mo-Fr 08:00-18:00'
 //
@@ -28,10 +28,10 @@ const validThrough = _validThrough.toISOString().slice(0, 10)
 export const jobPosting = {
   '@context': 'https://schema.org',
   '@type': 'JobPosting',
-  title: 'CDL Class A Truck Driver Jobs — Lincoln, NE (Company & Owner-Operator)',
+  title: 'CDL Class A Truck Driver Jobs — Chicago, IL (Company & Owner-Operator)',
   // description is REQUIRED by Google and must be HTML.
   description:
-    '<p>A2C Logistics CO. — a driver-first trucking company based in Lincoln, NE — ' +
+    '<p>A2C Logistics CO. — a driver-first trucking company based in Chicago, IL — ' +
     'is hiring <strong>Class A CDL truck drivers</strong> for both company (W-2) and ' +
     'owner-operator (lease-on) positions. Steady miles, real dispatch support, and ' +
     'consistent home time you can count on.</p>' +
@@ -52,10 +52,10 @@ export const jobPosting = {
     '@type': 'Place',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '5950 Colfax Avenue',
-      addressLocality: 'Lincoln',
-      addressRegion: 'NE',
-      postalCode: '68507',
+      streetAddress: '5240 W 47th Street',
+      addressLocality: 'Chicago',
+      addressRegion: 'IL',
+      postalCode: '60638',
       addressCountry: 'US', // REQUIRED inside the address
     },
   },
@@ -79,10 +79,10 @@ export const localBusiness = {
   email: 'kevin@a2clogisticsco.com',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: '5950 Colfax Avenue',
-    addressLocality: 'Lincoln',
-    addressRegion: 'NE',
-    postalCode: '68507',
+    streetAddress: '5240 W 47th Street',
+    addressLocality: 'Chicago',
+    addressRegion: 'IL',
+    postalCode: '60638',
     addressCountry: 'US',
   },
   openingHours: 'Mo-Fr 08:00-18:00', // Mon–Fri 8AM–6PM per NAP

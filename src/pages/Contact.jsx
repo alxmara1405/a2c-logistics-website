@@ -12,7 +12,7 @@ import { formatPhoneNumber } from '@/lib/utils'
 const contactInfo = [
   { icon: Phone, label: 'Phone', value: '(833) 562-3222', href: 'tel:+18335623222' },
   { icon: Mail, label: 'Email', value: 'kevin@a2clogisticsco.com', href: 'mailto:kevin@a2clogisticsco.com' },
-  { icon: MapPin, label: 'Address', value: '5950 Colfax Avenue, Lincoln, NE 68507', href: null },
+  { icon: MapPin, label: 'Address', value: '5240 W 47th Street, Chicago, IL 60638', href: null },
   { icon: Clock, label: 'Hours', value: 'Mon–Fri: 8AM–6PM', href: null },
 ]
 
@@ -47,8 +47,8 @@ export default function Contact() {
     <PageTransition>
       <Seo
         path="/contact"
-        title="Contact A2C Logistics — CDL Driver Jobs in Lincoln, NE"
-        description="Ready to drive with A2C Logistics in Lincoln, NE? Call, email, or send us a message and our team will get back to CDL Class A drivers quickly. Let's talk about your next move."
+        title="Contact A2C Logistics — CDL Driver Jobs in Chicago, IL"
+        description="Ready to drive with A2C Logistics in Chicago, IL? Call, email, or send us a message and our team will get back to CDL Class A drivers quickly. Let's talk about your next move."
       />
       {/* Hero */}
       <section className="pt-32 pb-20 bg-a2c-black">

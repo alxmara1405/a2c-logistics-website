@@ -43,7 +43,7 @@ const overlay = Buffer.from(`
   <rect x="500" y="498" width="200" height="4" rx="2" fill="#EF392C"/>
   <text x="600" y="552" text-anchor="middle"
         font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="25"
-        letter-spacing="3" fill="#E6E6E6">CDL CLASS A DRIVER JOBS &#183; LINCOLN, NE</text>
+        letter-spacing="3" fill="#E6E6E6">CDL CLASS A DRIVER JOBS &#183; CHICAGO, IL</text>
 </svg>`)
 
 const logo = await sharp(LOGO).resize({ width: LOGO_W }).toBuffer()

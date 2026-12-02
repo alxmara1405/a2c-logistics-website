@@ -58,8 +58,8 @@ export default function Services() {
     <PageTransition>
       <Seo
         path="/services"
-        title="Driver Support & Benefits — A2C Logistics, Lincoln, NE"
-        description="Steady freight, competitive pay, real dispatch support, and 24/7 backing for CDL Class A drivers at A2C Logistics in Lincoln, NE. Everything you need to keep moving and earning."
+        title="Driver Support & Benefits — A2C Logistics, Chicago, IL"
+        description="Steady freight, competitive pay, real dispatch support, and 24/7 backing for CDL Class A drivers at A2C Logistics in Chicago, IL. Everything you need to keep moving and earning."
       />
       {/* Hero */}
       <section className="pt-32 pb-20 bg-a2c-black">
